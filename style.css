@@ -1,0 +1,143 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Segoe UI", Arial, sans-serif;
+
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.app {
+  background: rgba(18, 18, 18, 0.9);
+  padding: 42px;
+  width: 100%;
+  max-width: 420px;
+
+  border-radius: 18px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+
+  animation: fadeIn 0.5s ease;
+}
+h1 {
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-align: center;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+  font-family: 'Montserrat', sans-serif;
+}
+
+.logo {
+  width: 120px;
+  margin: 0 auto 05px auto;
+  display: block;
+  filter: drop-shadow(0 6px 10px rgba(0,0,0,0.6)
+  );
+}
+
+ 
+input, select {
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+
+  font-size: 16px;
+  background: #2a2a2a;
+  color: #fff;
+}
+
+input::placeholder {
+  color: #aaa;
+}
+
+input:focus, select:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px #2ecc71;
+}#leitor {
+  font-size: 18px;
+  font-weight: bold;
+  background: #111;
+  border: 2px solid #2ecc71;
+}
+button {
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+
+  background: linear-gradient(135deg, #2ecc71, #27ae60);
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(46, 204, 113, 0.4);
+}
+
+button:active {
+  transform: scale(0.98);
+}@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}.bipado {
+  animation: bip 0.2s ease;
+}
+.contador {
+  text-align: center;
+  font-size: 18px;
+  font-weight: bold;
+  color: #ffffffcc;
+  margin-top: 5px;
+}
+
+.contador.ok {
+  color: #2ecc71;
+}
+
+.contador.erro {
+  color: #e74c3c;
+}
+@keyframes bip {
+  0% { background-color: #2ecc71; }
+  100% { background-color: #111; }
+}#status {
+  text-align: center;
+  font-weight: bold;
+  color: #2ecc71;
+}.progress {
+  width: 100%;
+  height: 12px;
+  background: #2a2a2a;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 8px;
+}
+
+.progress-bar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #2ecc71, #27ae60);
+  transition: width 0.2s ease;
+}

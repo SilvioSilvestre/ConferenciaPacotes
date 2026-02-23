@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Conferência de Pacotes</title>
+
+  <!-- Biblioteca XLSX -->
+  <script src="libs/xlsx.full.min.js"></script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- APP -->
+  <div class="app">
+
+    <!-- LOGO -->
+    <img src="Imagem/Edin.jpg.png" class="logo" alt="Logo">
+
+    <!-- TÍTULO -->
+    <h1>Conferência de Pacotes</h1>
+
+    <!-- TRANSPORTADORA -->
+    <select id="transportadora">
+      <option value="">Selecione a transportadora</option>
+      <option value="amazon">Amazon</option>
+      <option value="mercadolivre">Mercado Livre</option>
+      <option value="outros">Total / JadLog / Correios</option>
+    </select>
+
+    <!-- QUANTIDADE ESPERADA (AMAZON / ML) -->
+    <input
+      type="number"
+      id="quantidadeEsperada"
+      placeholder="Quantidade esperada (Amazon / ML)"
+      min="0"
+    >
+
+    <!-- EXCEL (OUTRAS TRANSPORTADORAS) -->
+    <input
+      type="file"
+      id="arquivoExcel"
+      accept=".xlsx"
+    >
+
+    <!-- LEITOR -->
+    <input
+      type="text"
+      id="leitor"
+      placeholder="Bipe o código e pressione ENTER"
+      autocomplete="off"
+    >
+
+    <!-- CONTADOR -->
+    <div id="contador" class="contador">
+      Bipados:
+      <span id="bipados">0</span>
+      /
+      <span id="esperados">0</span>
+    </div>
+
+    <!-- BARRA DE PROGRESSO -->
+    <div class="progress">
+      <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <!-- BOTÃO FINALIZAR -->
+    <button type="button" onclick="gerarRelatorio()">
+      Finalizar e Gerar Relatório
+    </button>
+
+  </div>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>
